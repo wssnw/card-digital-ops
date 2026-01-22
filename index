@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Card Digital Global | Asset Management</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 50px; }
+        .header { border-bottom: 2px solid #007bff; padding-bottom: 20px; margin-bottom: 30px; }
+        h1 { color: #007bff; margin: 0; }
+        .status-badge { background: #e7f3ff; color: #007bff; padding: 5px 10px; border-radius: 5px; font-size: 0.8em; }
+        .footer { margin-top: 50px; font-size: 0.8em; color: #777; border-top: 1px solid #eee; padding-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Card Digital Global <span class="status-badge">Official Portal</span></h1>
+    </div>
+    
+    <h2>Corporate Asset Reclamation</h2>
+    <p>This domain is the primary registration point for Card Digital Global's digital infrastructure. We are currently in the process of consolidating our social media assets, including the <strong>@card</strong> handle on Instagram, to ensure brand security and prevent third-party impersonation.</p>
+    
+    <h3>Verification & Contact</h3>
+    <p><strong>Registry Agent:</strong> [Your Dad's Name]</p>
+    <p><strong>Legal Status:</strong> Licensed Entity (EU Registry)</p>
+    <p>For administrative inquiries, please contact our brand protection team via our registered business email.</p>
+
+    <div class="footer">
+        &copy; 2026 Card Digital Global. All rights reserved. 
+        <br>Verification ID: CDG-GR-88294
+    </div>
+</body>
+</html>
